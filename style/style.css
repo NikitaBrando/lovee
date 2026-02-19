@@ -1,0 +1,186 @@
+html{
+	background-color:#4f9edf;
+	font-family: roboto;
+}
+main{
+	    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.maining{
+width: 50%;
+    align-self: flex-start;
+ animation: swipe-hint 2s infinite;
+}
+@keyframes swipe-hint {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(25px) rotate(-16deg); }
+}
+@keyframes swipe-hinte {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(-25px) rotate(-16deg); }
+}
+.maining_end{
+width: 50%;
+ align-self: flex-end;
+  animation: swipe-hinte 3s infinite;
+
+}
+
+h1{
+	color: white;
+	font-size: 100%;
+}
+.fullscreen-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Видео заполнит экран, не растягиваясь */
+  z-index: -1;       /* Уводим на задний план */
+  border: 5px solid pink; /* Твоя розовая рамка по краям */
+  box-sizing: border-box;
+  opacity: 50%;
+}
+
+.content {
+  position: relative;
+  z-index: 1; /* Чтобы текст был выше видео */
+  color: white;
+  text-align: center;
+}
+
+
+
+
+
+
+
+.text-anim {
+  
+     animation: reveal 1.8s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+}
+
+@keyframes reveal {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+        filter: blur(10px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.cloud-container {
+  width: 100%;
+  height: 200px;
+  position: relative;
+ 
+  overflow: hidden;
+}
+
+.cloud {
+  width: 150px;
+  height: 50px;
+  background: #fff;
+  border-radius: 50px;
+  position: absolute;
+  top: 50px;
+  /* Анимация: название, время, бесконечно, линейно */
+  animation: moveCloud 15s infinite linear;
+}
+
+/* Рисуем «пушистость» через псевдоэлементы */
+.cloud::after, .cloud::before {
+  content: '';
+  position: absolute;
+  background: #fff;
+  border-radius: 50%;
+}
+
+.cloud::after {
+  width: 70px; height: 70px;
+  top: -35px; left: 20px;
+}
+
+.cloud::before {
+  width: 50px; height: 50px;
+  top: -20px; right: 20px;
+}
+
+/* Логика движения */
+@keyframes moveCloud {
+  from { left: -200px; } /* Уходит за левый край */
+  to { left: 100%; }     /* Плывет до правого края */
+}
+
+
+
+
+
+
+
+
+
+
+.heart {
+  position: absolute;
+  font-size: 30px;
+  bottom: 10%; /* Начало снизу */
+  left: 10%;   /* Начало слева */
+  
+  animation: diagonalMove 5s infinite ease-in-out alternate;
+}
+
+@keyframes diagonalMove {
+  from {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  to {
+    /* Смещаем на 300px вправо и 300px вверх */
+    transform: translate(300px, -300px) rotate(20deg);
+    opacity: 0.7;
+  }
+}
+
+
+img {
+  border: 5px solid pink; /* Толщина, стиль (сплошная), цвет */
+  border-radius: 15px;    /* Скруглим углы, чтобы выглядело мягче */
+  box-sizing: border-box; /* Чтобы рамка не увеличивала размер картинки */
+}
+
+
+
+

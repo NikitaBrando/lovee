@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style/style.css">
+<script src="style/scripte.js" defer></script>
+
+	<title>N+M=S-Kuo</title>
+</head>
+
+<body>
+	<div class="video-bg">
+<video autoplay loop muted playsinline poster="image/placeholder.webp" class="fullscreen-bg">
+  <source src="image/11403920149037.mp4" type="video/mp4">
+</video>
+  <div class="content">
+    
+
+  
+
+	<header></header>
+	<main>
+		<img class="maining" class="clicked" src="./image/095e0e88-e852-40fd-bb18-81be7bf912f1.webp">
+
+		<img class="maining_end"src="./image/123qw.webp">
+<h1 class="text-anim"> 
+Мой нежный снег в жару<br>
+И укрывающий плед в холод<br>
+Мой уютный дом в лесу<br>
+И яркий свет в тоннеле<br>
+Мое сияние в глазах<br>
+И кислород в легких<br>
+Моя ностальгия в старости<br>
+И мечта в молодости<br>
+Моя башня в Париже<br>
+И сакура в Японии<br>
+Моя любовь и мое все</h1>
+
+<div class="cloud-container">
+  <div class="cloud"></div>
+</div>
+		<img class="maining"src="./image/awdasd.webp">
+
+<div class="heart">🫀</div>
+		<img class="maining_end"src="./image/iadwwa.webp">
+
+		<div class="cloud-container">
+  <div class="cloud"></div>
+</div>
+<h1 class="text-anim"> 
+Заботлива и нежна<br>
+Необыкновенно умна<br>
+Непостижимо красива<br>
+Воспитанна и благосклонна<br>
+Честна и бескорыстна<br>
+Лишь она разделит мои муки<br>
+Может понять поддержать<br>
+Любить и сострадать<br>
+Лучик света в темноте<br>
+Свет спасения души </h1>
+		<img class="maining"src="./image/awdasdssss.webp">
+
+		<img class="maining_end"src="./image/i.webp">
+		<div class="heart">🫀</div>
+	</div>
+</div>
+	</main>
+	<footer></footer>
+	<style>
+  .heart {
+    position: fixed;
+    color: #ff4b2b; /* Цвет сердечек */
+    font-size: 20px;
+    user-select: none;
+    pointer-events: none; /* Чтобы не мешали кликать по сайту */
+    z-index: 1;
+    animation: float linear forwards;
+  }
+
+  @keyframes float {
+    0% {
+      transform: translateY(10vh) scale(0);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(-10vh) scale(1.5);
+      opacity: 0;
+    }
+  }
+</style>
+
+<script>
+  function createHeart() {
+    const heart = document.createElement('div');
+    heart.classList.add('heart');
+    
+    // Выбираем случайный символ сердечка
+    const shapes = ['🫀', '💖', '🫀', '💓', '🫀'];
+    heart.innerText = shapes[Math.floor(Math.random() * shapes.length)];
+    
+    // Случайная позиция по горизонтали
+    heart.style.left = Math.random() * 100 + "vw";
+    
+    // Случайная длительность полета (от 3 до 6 секунд)
+    const duration = Math.random() * 6 + 3;
+    heart.style.animationDuration = duration + "s";
+    
+    // Случайный размер
+    heart.style.fontSize = Math.random() * 20 + 10 + "px";
+    
+    document.body.appendChild(heart);
+
+    // Удаляем элемент после завершения анимации, чтобы не висел в памяти
+    setTimeout(() => {
+      heart.remove();
+    }, duration * 1000);
+  }
+
+  // Создавать новое сердечко каждые 300мс
+  setInterval(createHeart, 300);
+</script>
+</body>
+</html>
